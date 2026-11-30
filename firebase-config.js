@@ -1,16 +1,24 @@
 // Firebase Configuration (Apne Firebase Console se keys yahan replace karein)
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
 const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "YOUR_PROJECT.firebaseapp.com",
-    databaseURL: "https://YOUR_PROJECT-default-rtdb.firebaseio.com",
-    projectId: "YOUR_PROJECT_ID",
-    storageBucket: "YOUR_PROJECT.appspot.com",
-    messagingSenderId: "YOUR_SENDER_ID",
-    appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyCmzekmXEXPlsxegcVx-ATEeopxjOCXLQU",
+  authDomain: "gpc-sarkhadi.firebaseapp.com",
+  databaseURL: "https://gpc-sarkhadi-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "gpc-sarkhadi",
+  storageBucket: "gpc-sarkhadi.firebasestorage.app",
+  messagingSenderId: "6514070962",
+  appId: "1:6514070962:web:21c605776e5705ff4500ab"
 };
 
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
 // Check karega ki Firebase configured hai ya nahi
-const isFirebaseConfigured = firebaseConfig.apiKey !== "YOUR_API_KEY";
+const isFirebaseConfigured = firebaseConfig.apiKey !== "AIzaSyCmzekmXEXPlsxegcVx-ATEeopxjOCXLQU";
 let db = null;
 
 if (isFirebaseConfigured && typeof firebase !== 'undefined') {
