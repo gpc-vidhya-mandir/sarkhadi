@@ -1,194 +1,142 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ghanshyam Prasad Choukarya Vidya Mandir | Sarkhadi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>घनश्याम प्रसाद चौकरया विद्या मंदिर सरखड़ी | दमोह, मध्य प्रदेश</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Live Notice Ticker -->
     <div class="top-ticker">
-        <span class="ticker-label">LATEST</span>
+        <span class="ticker-label">ताज़ा सूचना</span>
         <div class="ticker-wrap">
-            <div class="ticker-move" id="liveTicker">Loading latest school announcements...</div>
+            <div class="ticker-move" id="liveTicker">📚 ज्ञान से विकास, संस्कार से उत्कर्ष • सत्र 2026–27 के लिए प्रवेश प्रारंभ • संपर्क: +91 70245 92100</div>
         </div>
     </div>
 
-    <!-- Navbar -->
     <header>
         <div class="nav-container">
             <a href="index.html" class="brand">
-                <img src="logo.png" alt="School Logo">
+                <img src="logo.png" alt="विद्यालय लोगो">
                 <div>
-                    <h1>GPC Vidya Mandir</h1>
-                    <span>Sarkhadi, Damoh (M.P.)</span>
+                    <h1>घनश्याम प्रसाद चौकरया विद्या मंदिर</h1>
+                    <span>सरखड़ी, जिला दमोह (म.प्र.) • ज्ञान से विकास, संस्कार से उत्कर्ष</span>
                 </div>
             </a>
             <button class="menu-toggle" onclick="toggleMenu()">☰</button>
             <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#notices">Notices</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="academics.html">Academics</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#admission" class="btn-nav">Admission 2026–27</a></li>
-                <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin</a></li>
+                <li><a href="#home" class="active">होम</a></li>
+                <li><a href="#notices">सूचना पटल</a></li>
+                <li><a href="#gallery">गैलरी</a></li>
+                <li><a href="#admission" class="btn-nav">प्रवेश 2026–27</a></li>
+                <li><a href="admin.html" style="color: #d97706; font-weight: 700;">Admin</a></li>
             </ul>
         </div>
     </header>
 
-    <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-content" data-aos="fade-up">
-            <span class="hero-badge">Admissions Open 2026–27</span>
-            <h2>Shaping Bright Futures with Discipline & Quality Education</h2>
-            <p>Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi mein modern teaching, strong values, aur har student ke overall development par focus kiya jata hai.</p>
+            <span class="hero-badge">🎓 प्रवेश प्रारंभ • सत्र 2026–27 (Nursery से कक्षा 8 तक)</span>
+            <h2>ज्ञान से विकास, संस्कार से उत्कर्ष</h2>
+            <p>घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी — स्वर्गीय श्री घनश्याम प्रसाद चौकरया जी की स्मृति को समर्पित एवं श्री रामकृष्ण चौकरया जी द्वारा स्थापित संस्कारयुक्त विद्यालय।</p>
             <div class="hero-btns">
-                <a href="#admission" class="btn-primary">Apply Online Now</a>
-                <a href="#notices" class="btn-outline">View Notice Board</a>
+                <a href="#admission" class="btn-primary">ऑनलाइन Admission फॉर्म भरें</a>
+                <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="btn-outline">💬 WhatsApp पूछताछ</a>
             </div>
         </div>
     </section>
 
-    <!-- Animated Stats -->
-    <div class="stats-section" data-aos="fade-up" data-aos-delay="100">
+    <div class="stats-section" data-aos="fade-up">
         <div class="stats-grid">
-            <div class="stat-item"><h3 class="counter" data-target="850">0</h3><p>Active Students</p></div>
-            <div class="stat-item"><h3 class="counter" data-target="35">0</h3><p>Qualified Teachers</p></div>
-            <div class="stat-item"><h3 class="counter" data-target="100">0</h3><p>% Board Result Focus</p></div>
-            <div class="stat-item"><h3 class="counter" data-target="15">0</h3><p>Years of Excellence</p></div>
+            <div class="stat-item"><h3 class="counter" data-target="8" data-suffix=" तक">0</h3><p>Nursery से कक्षा 8 तक शिक्षा</p></div>
+            <div class="stat-item"><h3 class="counter" data-target="100" data-suffix="%">0</h3><p>संस्कार एवं अनुशासन पर ध्यान</p></div>
+            <div class="stat-item"><h3 class="counter" data-target="12" data-suffix="+">0</h3><p>मासिक मूल्यांकन एवं PTM</p></div>
+            <div class="stat-item"><h3 class="counter" data-target="360" data-suffix="°">0</h3><p>सर्वांगीण विकास</p></div>
         </div>
     </div>
 
-    <!-- Live Notice Board -->
     <section class="section" id="notices">
         <div class="section-header" data-aos="fade-up">
-            <h2>Live Notice Board</h2>
-            <p>School ke sabhi latest circulars, exam updates aur holidays yahan turant update hote hain.</p>
+            <span class="sub-tag">LATEST ANNOUNCEMENTS</span>
+            <h2>लाइव सूचना पटल (Notice Board)</h2>
+            <p>विद्यालय के सभी महत्वपूर्ण परिपत्र, परीक्षा और प्रवेश संबंधी सूचनाएँ यहाँ तुरंत अपडेट होती हैं।</p>
         </div>
-        <div class="grid-3" id="noticeContainer" data-aos="fade-up">
-            <!-- Dynamic Notices Yahan Load Honge -->
-        </div>
+        <div class="grid-3" id="noticeContainer" data-aos="fade-up"></div>
     </section>
 
-    <!-- Founder's Message -->
-    <section class="section">
-        <div class="founder-box" data-aos="fade-up">
-            <img src="founder.jpg" alt="Founder">
-            <div>
-                <span class="badge" style="margin-bottom: 10px;">Leadership Message</span>
-                <h2 style="margin-bottom: 14px; color: var(--primary);">Hamara Lakshya: Sanskar aur Shiksha</h2>
-                <p style="color: var(--text-muted); margin-bottom: 18px;">
-                    Hamara vishwas hai ki har bacche mein aage badhne ki kshamta hoti hai. Sahi margdarshan, anushasan aur modern facilities ke saath hum students ko aane wale kal ke liye taiyar karte hain.
-                </p>
-                <a href="founder.html" class="btn-primary">Read Full Message</a>
+    <section class="section-alt" id="gallery">
+        <div class="section-alt-inner">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-tag">SCHOOL GALLERY</span>
+                <h2>विद्यालय परिसर, शिक्षक एवं स्मृतियाँ</h2>
             </div>
+            <div class="gallery-filters">
+                <button class="filter-btn active" onclick="filterGallery('All', this)">सभी</button>
+                <button class="filter-btn" onclick="filterGallery('Campus', this)">कैंपस</button>
+                <button class="filter-btn" onclick="filterGallery('Teachers', this)">शिक्षक</button>
+                <button class="filter-btn" onclick="filterGallery('Memories', this)">स्मृतियाँ</button>
+            </div>
+            <div class="grid-3" id="galleryContainer" data-aos="fade-up"></div>
         </div>
     </section>
 
-    <!-- Dynamic Gallery -->
-    <section class="section" id="gallery">
-        <div class="section-header" data-aos="fade-up">
-            <h2>Campus & Event Gallery</h2>
-            <p>School campus, cultural programs aur student activities ki jhalak.</p>
-        </div>
-        <div class="gallery-filters">
-            <button class="filter-btn active" onclick="filterGallery('All', this)">All</button>
-            <button class="filter-btn" onclick="filterGallery('Campus', this)">Campus</button>
-            <button class="filter-btn" onclick="filterGallery('Cultural', this)">Cultural</button>
-            <button class="filter-btn" onclick="filterGallery('Events', this)">Events</button>
-        </div>
-        <div class="grid-3" id="galleryContainer" data-aos="fade-up">
-            <!-- Dynamic Photos Yahan Load Honge -->
-        </div>
-    </section>
-
-    <!-- Online Admission Portal -->
     <section class="section" id="admission">
-        <div class="card" data-aos="fade-up" style="max-width: 850px; margin: auto;">
-            <div class="section-header" style="margin-bottom: 25px;">
-                <h2>Online Admission Registration</h2>
-                <p>Form bharein aur turant apna Application ID paayein. School office aapse contact karega.</p>
+        <div class="card" data-aos="fade-up" style="max-width: 860px; margin: auto;">
+            <div class="section-header" style="margin-bottom: 24px;">
+                <span class="sub-tag">ONLINE ADMISSION</span>
+                <h2>ऑनलाइन प्रवेश पंजीयन (सत्र 2026–27)</h2>
             </div>
             <form id="admissionForm">
                 <div class="form-grid">
                     <div class="form-group">
-                        <label>Student Full Name *</label>
-                        <input type="text" id="stName" required placeholder="e.g. Aarav Patel">
+                        <label>विद्यार्थी का पूरा नाम *</label>
+                        <input type="text" id="stName" required placeholder="जैसे: आरव पटेल">
                     </div>
                     <div class="form-group">
-                        <label>Father's / Guardian's Name *</label>
-                        <input type="text" id="stFather" required placeholder="e.g. Rajesh Patel">
+                        <label>पिता / अभिभावक का नाम *</label>
+                        <input type="text" id="stFather" required placeholder="जैसे: श्री राजेश पटेल">
                     </div>
                     <div class="form-group">
-                        <label>Class Applying For *</label>
+                        <label>प्रवेश हेतु कक्षा *</label>
                         <select id="stClass" required>
-                            <option value="">Select Class</option>
-                            <option>Nursery / KG</option>
-                            <option>Class 1 to 5</option>
-                            <option>Class 6 to 8</option>
-                            <option>Class 9 to 10</option>
-                            <option>Class 11 to 12</option>
+                            <option value="">कक्षा चुनें</option>
+                            <option>Nursery</option><option>KG</option>
+                            <option>कक्षा 1</option><option>कक्षा 2</option><option>कक्षा 3</option>
+                            <option>कक्षा 4</option><option>कक्षा 5</option><option>कक्षा 6</option>
+                            <option>कक्षा 7</option><option>कक्षा 8</option>
                         </select>
                     </div>
                     <div class="form-group">
-                        <label>Mobile Number (WhatsApp) *</label>
-                        <input type="tel" id="stPhone" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                        <label>मोबाइल नंबर (WhatsApp) *</label>
+                        <input type="tel" id="stPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर">
                     </div>
                 </div>
                 <div class="form-group">
-                    <label>Village / Address *</label>
-                    <input type="text" id="stAddress" required placeholder="Village, Post, District">
+                    <label>ग्राम / पूरा पता *</label>
+                    <input type="text" id="stAddress" required placeholder="ग्राम, पोस्ट, जिला">
                 </div>
-                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 10px;">Submit Admission Form</button>
+                <button type="submit" class="btn-primary" style="width: 100%;">📩 प्रवेश फॉर्म सबमिट करें</button>
                 <div id="admissionSuccess" class="alert-success"></div>
             </form>
         </div>
     </section>
 
-    <!-- Lightbox Modal -->
     <div class="lightbox" id="lightbox" onclick="closeLightbox()">
         <span class="lightbox-close">&times;</span>
         <img id="lightboxImg" src="" alt="Preview">
-        <p id="lightboxCap" style="color: #fff; margin-top: 12px;"></p>
+        <p id="lightboxCap" style="color: #fff; margin-top: 14px;"></p>
     </div>
 
-    <!-- Footer -->
     <footer>
-        <div class="footer-grid">
-            <div>
-                <h4>GPC Vidya Mandir</h4>
-                <p style="font-size: 0.9rem;">Sarkhadi, District Damoh, Madhya Pradesh. Dedicated to academic excellence and holistic student growth.</p>
-            </div>
-            <div>
-                <h4>Quick Links</h4>
-                <a href="about.html">About School</a>
-                <a href="academics.html">Academics</a>
-                <a href="facilities.html">Facilities</a>
-                <a href="contact.html">Contact Us</a>
-            </div>
-            <div>
-                <h4>Portal</h4>
-                <a href="#admission">Online Admission</a>
-                <a href="#notices">Notice Board</a>
-                <a href="admin.html">Admin Control Panel</a>
-            </div>
-        </div>
         <div class="footer-bottom">
-            &copy; 2026 Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi. All Rights Reserved.
+            &copy; <span id="currentYear">2026</span> घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी • संपर्क: +91 70245 92100
         </div>
     </footer>
 
-    <!-- WhatsApp Quick Chat (Apna number replace karein) -->
-    <a href="https://wa.me/919999999999?text=Namaste,%20mujhe%20school%20admission%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" class="whatsapp-float">
-        💬 WhatsApp Help
-    </a>
+    <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="whatsapp-float">💬 WhatsApp सहायता</a>
 
-    <!-- Firebase SDKs (Compat version for easy static hosting) -->
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
