@@ -1,76 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Facilities | GPC Vidya Mandir, Sarkhadi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>सुविधाएँ (Facilities) | घनश्याम प्रसाद चौकरया विद्या मंदिर सरखड़ी</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <div class="top-ticker">
+        <span class="ticker-label">ताज़ा सूचना</span>
+        <div class="ticker-wrap">
+            <div class="ticker-move" id="liveTicker">📚 ज्ञान से विकास, संस्कार से उत्कर्ष • सत्र 2026–27 के लिए प्रवेश प्रारंभ • संपर्क: +91 70245 92100</div>
+        </div>
+    </div>
+
     <header>
         <div class="nav-container">
             <a href="index.html" class="brand">
-                <img src="logo.png" alt="School Logo">
-                <div><h1>GPC Vidya Mandir</h1><span>Sarkhadi, Damoh (M.P.)</span></div>
+                <img src="logo.png" alt="विद्यालय लोगो">
+                <div>
+                    <h1>घनश्याम प्रसाद चौकरया विद्या मंदिर</h1>
+                    <span>सरखड़ी, जिला दमोह (म.प्र.) • ज्ञान से विकास, संस्कार से उत्कर्ष</span>
+                </div>
             </a>
-            <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="academics.html">Academics</a></li>
-                <li><a href="facilities.html" style="color: var(--secondary); font-weight: 700;">Facilities</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="index.html#admission" class="btn-nav">Admission 2026–27</a></li>
+                <li><a href="index.html">होम</a></li>
+                <li><a href="about.html">विद्यालय</a></li>
+                <li><a href="academics.html">शिक्षा व्यवस्था</a></li>
+                <li><a href="facilities.html" class="active">सुविधाएँ</a></li>
+                <li><a href="founder.html">संस्थापक</a></li>
+                <li><a href="gallery.html">गैलरी</a></li>
+                <li><a href="news.html">समाचार एवं सूचना</a></li>
+                <li><a href="contact.html">संपर्क</a></li>
+                <li><a href="admissions.html" class="btn-nav">प्रवेश 2026–27</a></li>
+                <li><a href="admin.html" style="color: #d97706; font-weight: 700;">Admin</a></li>
             </ul>
         </div>
     </header>
 
-    <section class="hero" style="min-height: 42vh;">
+    <section class="hero" style="min-height: 40vh;">
         <div class="hero-content" data-aos="fade-up">
-            <span class="hero-badge">Campus & Infrastructure</span>
-            <h2>Safe, Clean & Student-Friendly Environment</h2>
-            <p>Padhai ke saath-saath khel-kood, sanskritik karyakram aur safe campus facilities.</p>
+            <span class="hero-badge">🏫 CAMPUS & FACILITIES</span>
+            <h2>विद्यालय की प्रमुख सुविधाएँ</h2>
+            <p>विद्यार्थियों के सीखने, खेलने और सुरक्षित वातावरण में आगे बढ़ने के लिए आवश्यक सभी सुविधाएँ।</p>
         </div>
     </section>
 
     <section class="section">
         <div class="grid-3" data-aos="fade-up">
             <div class="card">
-                <h3>🏫 Spacious Classrooms</h3>
-                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.92rem;">Hawaadar aur roshni se bharpoor classrooms jahan har student ko comfortable seating aur clear board visibility milti hai.</p>
+                <div class="card-icon">🏫</div>
+                <h3>स्वच्छ एवं हवादार कक्षा-कक्ष</h3>
+                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.93rem;">रोशनी और हवा से भरपूर शांत कक्षा-कक्ष, जहाँ विद्यार्थियों के बैठने और एकाग्रता से पढ़ने की उत्तम व्यवस्था है।</p>
             </div>
             <div class="card">
-                <h3>📚 Library & Reading Zone</h3>
-                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.92rem;">Textbooks, reference guides, competitive exam books aur general knowledge magazines ka collection.</p>
+                <div class="card-icon">👨‍🏫</div>
+                <h3>समर्पित एवं अनुभवी शिक्षक</h3>
+                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.93rem;">प्रत्येक विषय को सरल और रोचक ढंग से समझाने वाले अनुभवी शिक्षक, जो हर बच्चे की प्रगति पर व्यक्तिगत ध्यान देते हैं।</p>
             </div>
             <div class="card">
-                <h3>🔬 Science & Practical Learning</h3>
-                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.92rem;">Science concepts ko sirf ratne ke bajay practical demonstrations ke zariye samjhaya jata hai.</p>
+                <div class="card-icon">🙏</div>
+                <h3>प्रातःकालीन प्रार्थना एवं संस्कार सभा</h3>
+                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.93rem;">प्रतिदिन प्रार्थना, राष्ट्रगान, भजन, सुविचार, समाचार वाचन और सामान्य ज्ञान प्रश्नों से दिन की सकारात्मक शुरुआत।</p>
             </div>
             <div class="card">
-                <h3>🏏 Sports & Playground</h3>
-                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.92rem;">Outdoor games, yoga, PT aur annual sports competitions ke liye khula khel maidan.</p>
+                <div class="card-icon">🏏</div>
+                <h3>खेलकूद एवं शारीरिक विकास</h3>
+                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.93rem;">आउटडोर खेल, व्यायाम (PT), योग एवं वार्षिक खेल प्रतियोगिताओं के माध्यम से शारीरिक और मानसिक स्वास्थ्य का विकास।</p>
             </div>
             <div class="card">
-                <h3>🎭 Cultural & Morning Assembly</h3>
-                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.92rem;">Prarthana sabha, bhajan, speech, debate aur national festivals par students ko stage confidence diya jata hai.</p>
+                <div class="card-icon">🎭</div>
+                <h3>सांस्कृतिक एवं राष्ट्रीय पर्व आयोजन</h3>
+                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.93rem;">स्वतंत्रता दिवस, गणतंत्र दिवस, शिक्षक दिवस एवं वार्षिक उत्सव में भाषण, गीत और नाट्य प्रस्तुति से आत्मविश्वास निर्माण।</p>
             </div>
             <div class="card">
-                <h3>💧 Clean Drinking Water & Safety</h3>
-                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.92rem;">Shuddh peene ka paani, swachh washrooms aur disciplined campus supervision.</p>
+                <div class="card-icon">💧</div>
+                <h3>स्वच्छ पेयजल एवं सुरक्षित परिसर</h3>
+                <p style="color: var(--text-muted); margin-top: 8px; font-size: 0.93rem;">विद्यार्थियों के लिए शुद्ध पेयजल, स्वच्छ शौचालय तथा पूरे विद्यालय समय के दौरान सुरक्षित एवं अनुशासित निगरानी।</p>
             </div>
         </div>
     </section>
 
     <footer>
-        <div class="footer-bottom">&copy; 2026 Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi. All Rights Reserved.</div>
+        <div class="footer-bottom">
+            &copy; <span id="currentYear">2026</span> घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी • संपर्क: +91 70245 92100
+        </div>
     </footer>
 
-    <a href="https://wa.me/919999999999" target="_blank" class="whatsapp-float">💬 WhatsApp Help</a>
+    <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="whatsapp-float">💬 WhatsApp सहायता</a>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ duration: 800, once: true });</script>
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
