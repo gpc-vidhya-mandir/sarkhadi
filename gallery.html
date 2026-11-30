@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>फोटो गैलरी (Gallery) | घनश्याम प्रसाद चौकरया विद्या मंदिर सरखड़ी</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-ticker">
+        <span class="ticker-label">ताज़ा सूचना</span>
+        <div class="ticker-wrap">
+            <div class="ticker-move" id="liveTicker">📚 ज्ञान से विकास, संस्कार से उत्कर्ष • सत्र 2026–27 के लिए प्रवेश प्रारंभ • संपर्क: +91 70245 92100</div>
+        </div>
+    </div>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="विद्यालय लोगो">
+                <div>
+                    <h1>घनश्याम प्रसाद चौकरया विद्या मंदिर</h1>
+                    <span>सरखड़ी, जिला दमोह (म.प्र.) • ज्ञान से विकास, संस्कार से उत्कर्ष</span>
+                </div>
+            </a>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">होम</a></li>
+                <li><a href="about.html">विद्यालय</a></li>
+                <li><a href="academics.html">शिक्षा व्यवस्था</a></li>
+                <li><a href="facilities.html">सुविधाएँ</a></li>
+                <li><a href="founder.html">संस्थापक</a></li>
+                <li><a href="gallery.html" class="active">गैलरी</a></li>
+                <li><a href="news.html">समाचार एवं सूचना</a></li>
+                <li><a href="contact.html">संपर्क</a></li>
+                <li><a href="admissions.html" class="btn-nav">प्रवेश 2026–27</a></li>
+                <li><a href="admin.html" style="color: #d97706; font-weight: 700;">Admin</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-content" data-aos="fade-up">
+            <span class="hero-badge">📸 PHOTO GALLERY</span>
+            <h2>विद्यालय फोटो गैलरी</h2>
+            <p>विद्यालय परिसर, सम्माननीय स्मृतियाँ, शिक्षक परिवार एवं सांस्कृतिक कार्यक्रमों की झलकियाँ।</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="gallery-filters" data-aos="fade-up">
+            <button class="filter-btn active" onclick="filterGallery('All', this)">सभी तस्वीरें</button>
+            <button class="filter-btn" onclick="filterGallery('Campus', this)">विद्यालय परिसर</button>
+            <button class="filter-btn" onclick="filterGallery('Teachers', this)">शिक्षक एवं स्टाफ</button>
+            <button class="filter-btn" onclick="filterGallery('Memories', this)">स्मृतियाँ एवं संस्थापक</button>
+            <button class="filter-btn" onclick="filterGallery('Events', this)">कार्यक्रम</button>
+        </div>
+
+        <div class="grid-3" id="galleryContainer" data-aos="fade-up"></div>
+    </section>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightboxImg" src="" alt="Preview">
+        <p id="lightboxCap" style="color: #fff; margin-top: 14px;"></p>
+    </div>
+
+    <footer>
+        <div class="footer-bottom">
+            &copy; <span id="currentYear">2026</span> घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी • संपर्क: +91 70245 92100
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="whatsapp-float">💬 WhatsApp सहायता</a>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
