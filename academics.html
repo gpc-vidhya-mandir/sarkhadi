@@ -1,79 +1,105 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academics | GPC Vidya Mandir, Sarkhadi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>शिक्षा व्यवस्था (Academics) | घनश्याम प्रसाद चौकरया विद्या मंदिर सरखड़ी</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <div class="top-ticker">
+        <span class="ticker-label">ताज़ा सूचना</span>
+        <div class="ticker-wrap">
+            <div class="ticker-move" id="liveTicker">📚 ज्ञान से विकास, संस्कार से उत्कर्ष • सत्र 2026–27 के लिए प्रवेश प्रारंभ • संपर्क: +91 70245 92100</div>
+        </div>
+    </div>
+
     <header>
         <div class="nav-container">
             <a href="index.html" class="brand">
-                <img src="logo.png" alt="School Logo">
-                <div><h1>GPC Vidya Mandir</h1><span>Sarkhadi, Damoh (M.P.)</span></div>
+                <img src="logo.png" alt="विद्यालय लोगो">
+                <div>
+                    <h1>घनश्याम प्रसाद चौकरया विद्या मंदिर</h1>
+                    <span>सरखड़ी, जिला दमोह (म.प्र.) • ज्ञान से विकास, संस्कार से उत्कर्ष</span>
+                </div>
             </a>
-            <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="academics.html" style="color: var(--secondary); font-weight: 700;">Academics</a></li>
-                <li><a href="facilities.html">Facilities</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="index.html#admission" class="btn-nav">Admission 2026–27</a></li>
+                <li><a href="index.html">होम</a></li>
+                <li><a href="about.html">विद्यालय</a></li>
+                <li><a href="academics.html" class="active">शिक्षा व्यवस्था</a></li>
+                <li><a href="facilities.html">सुविधाएँ</a></li>
+                <li><a href="founder.html">संस्थापक</a></li>
+                <li><a href="gallery.html">गैलरी</a></li>
+                <li><a href="news.html">समाचार एवं सूचना</a></li>
+                <li><a href="contact.html">संपर्क</a></li>
+                <li><a href="admissions.html" class="btn-nav">प्रवेश 2026–27</a></li>
+                <li><a href="admin.html" style="color: #d97706; font-weight: 700;">Admin</a></li>
             </ul>
         </div>
     </header>
 
-    <section class="hero" style="min-height: 42vh;">
+    <section class="hero" style="min-height: 40vh;">
         <div class="hero-content" data-aos="fade-up">
-            <span class="hero-badge">Academic Excellence</span>
-            <h2>Structured Curriculum from Nursery to Class 12</h2>
-            <p>MP Board curriculum ke saath concept clarity, regular unit tests aur board exam preparation.</p>
+            <span class="hero-badge">📚 ACADEMICS & CURRICULUM</span>
+            <h2>सुव्यवस्थित पाठ्यक्रम एवं शिक्षण पद्धति</h2>
+            <p>Nursery से कक्षा 8 तक विद्यार्थियों की समझ, भाषा कौशल, गणितीय तर्कशक्ति और नैतिक विकास पर केंद्रित शिक्षा।</p>
         </div>
     </section>
 
     <section class="section">
         <div class="section-header" data-aos="fade-up">
-            <h2>Academic Wings</h2>
-            <p>Har age-group ke students ke liye alag aur focused teaching methodology.</p>
+            <span class="sub-tag">ACADEMIC WINGS</span>
+            <h2>कक्षा स्तर एवं पाठ्यक्रम संरचना</h2>
         </div>
 
         <div class="grid-3" data-aos="fade-up">
             <div class="card">
-                <span class="badge">Pre-Primary & Primary</span>
-                <h3 style="margin: 10px 0;">Nursery to Class 5</h3>
-                <p style="color: var(--text-muted); font-size: 0.92rem;">Activity-based learning, strong foundation in Hindi, English, Maths, handwriting aur moral values.</p>
+                <div class="card-icon">🧸</div>
+                <span class="badge">पूर्व-प्राथमिक वर्ग</span>
+                <h3 style="margin: 10px 0;">Nursery एवं KG</h3>
+                <p style="color: var(--text-muted); font-size: 0.93rem;">अक्षर ज्ञान, संख्या ज्ञान, कविताएँ, चित्रों एवं खेल गतिविधियों द्वारा शिक्षण तथा स्वच्छता व शिष्टाचार की अच्छी आदतें।</p>
             </div>
             <div class="card">
-                <span class="badge">Middle Wing</span>
-                <h3 style="margin: 10px 0;">Class 6 to Class 8</h3>
-                <p style="color: var(--text-muted); font-size: 0.92rem;">Science, Mathematics, Social Studies aur Computer basics par focus, weekly tests aur doubt-clearing sessions.</p>
+                <div class="card-icon">📖</div>
+                <span class="badge">प्राथमिक वर्ग</span>
+                <h3 style="margin: 10px 0;">कक्षा 1 से कक्षा 5</h3>
+                <p style="color: var(--text-muted); font-size: 0.93rem;">हिंदी, अंग्रेजी, गणित एवं पर्यावरण अध्ययन की मजबूत नींव, सुंदर लेखन (Handwriting), पठन अभ्यास और साप्ताहिक गृहकार्य जाँच।</p>
             </div>
             <div class="card">
-                <span class="badge">High & Higher Secondary</span>
-                <h3 style="margin: 10px 0;">Class 9 to Class 12</h3>
-                <p style="color: var(--text-muted); font-size: 0.92rem;">Board exam oriented preparation, model paper practice, pre-board exams aur career counseling.</p>
+                <div class="card-icon">🎓</div>
+                <span class="badge">माध्यमिक वर्ग</span>
+                <h3 style="margin: 10px 0;">कक्षा 6 से कक्षा 8</h3>
+                <p style="color: var(--text-muted); font-size: 0.93rem;">विज्ञान, गणित, सामाजिक विज्ञान, हिंदी, अंग्रेजी व संस्कृत का गहन अध्ययन, सामान्य ज्ञान, निबंध लेखन एवं नियमित मासिक टेस्ट।</p>
             </div>
         </div>
 
-        <div class="card" data-aos="fade-up" style="margin-top: 40px; border-left: 5px solid var(--secondary);">
-            <h3 style="margin-bottom: 10px;">📊 Assessment & Parent-Teacher Meetings (PTM)</h3>
-            <p style="color: var(--text-muted); font-size: 0.94rem;">
-                Har mahine Monthly Test aur har term ke baad Parent-Teacher Meeting (PTM) aayojit ki jati hai, taaki parents ko bacche ki attendance aur academic progress ki poori jaankari milti rahe.
-            </p>
+        <div class="grid-2" data-aos="fade-up" style="margin-top: 38px;">
+            <div class="card" style="border-left: 5px solid var(--secondary);">
+                <h3 style="margin-bottom: 10px;">📝 मूल्यांकन एवं परीक्षा प्रणाली</h3>
+                <p style="color: var(--text-muted); font-size: 0.94rem;">विद्यार्थियों की निरंतर प्रगति जांचने के लिए मासिक यूनिट टेस्ट, अर्धवार्षिक परीक्षा और वार्षिक परीक्षा का आयोजन किया जाता है।</p>
+            </div>
+            <div class="card" style="border-left: 5px solid var(--accent);">
+                <h3 style="margin-bottom: 10px;">🤝 अभिभावक-शिक्षक संवाद (PTM)</h3>
+                <p style="color: var(--text-muted); font-size: 0.94rem;">समय-समय पर आयोजित अभिभावक बैठक में उपस्थिति, अनुशासन और परीक्षा परिणामों पर अभिभावकों से सीधा संवाद किया जाता है।</p>
+            </div>
         </div>
     </section>
 
     <footer>
-        <div class="footer-bottom">&copy; 2026 Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi. All Rights Reserved.</div>
+        <div class="footer-bottom">
+            &copy; <span id="currentYear">2026</span> घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी • संपर्क: +91 70245 92100
+        </div>
     </footer>
 
-    <a href="https://wa.me/919999999999" target="_blank" class="whatsapp-float">💬 WhatsApp Help</a>
+    <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="whatsapp-float">💬 WhatsApp सहायता</a>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ duration: 800, once: true });</script>
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
