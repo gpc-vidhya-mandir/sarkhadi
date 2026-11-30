@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>प्रवेश 2026–27 (Admissions) | घनश्याम प्रसाद चौकरया विद्या मंदिर सरखड़ी</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-ticker">
+        <span class="ticker-label">ताज़ा सूचना</span>
+        <div class="ticker-wrap">
+            <div class="ticker-move" id="liveTicker">📚 ज्ञान से विकास, संस्कार से उत्कर्ष • सत्र 2026–27 के लिए प्रवेश प्रारंभ • संपर्क: +91 70245 92100</div>
+        </div>
+    </div>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="विद्यालय लोगो">
+                <div>
+                    <h1>घनश्याम प्रसाद चौकरया विद्या मंदिर</h1>
+                    <span>सरखड़ी, जिला दमोह (म.प्र.) • ज्ञान से विकास, संस्कार से उत्कर्ष</span>
+                </div>
+            </a>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">होम</a></li>
+                <li><a href="about.html">विद्यालय</a></li>
+                <li><a href="academics.html">शिक्षा व्यवस्था</a></li>
+                <li><a href="facilities.html">सुविधाएँ</a></li>
+                <li><a href="founder.html">संस्थापक</a></li>
+                <li><a href="gallery.html">गैलरी</a></li>
+                <li><a href="news.html">समाचार एवं सूचना</a></li>
+                <li><a href="contact.html">संपर्क</a></li>
+                <li><a href="admissions.html" class="btn-nav">प्रवेश 2026–27</a></li>
+                <li><a href="admin.html" style="color: #d97706; font-weight: 700;">Admin</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-content" data-aos="fade-up">
+            <span class="hero-badge">🎓 ADMISSIONS OPEN 2026–27</span>
+            <h2>विद्यालय में प्रवेश (Nursery से कक्षा 8 तक)</h2>
+            <p>अपने बच्चे के उज्ज्वल भविष्य की मजबूत नींव रखने के लिए आज ही ऑनलाइन आवेदन करें या विद्यालय कार्यालय में संपर्क करें।</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="card" data-aos="fade-up" style="max-width: 880px; margin: 0 auto 45px;">
+            <div class="section-header" style="margin-bottom: 24px;">
+                <span class="sub-tag">ONLINE REGISTRATION</span>
+                <h2>ऑनलाइन प्रवेश आवेदन फॉर्म</h2>
+                <p>सही जानकारी भरकर सबमिट करें। फॉर्म जमा होते ही आपको एक Application ID प्राप्त होगा।</p>
+            </div>
+            <form id="admissionForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>विद्यार्थी का पूरा नाम *</label>
+                        <input type="text" id="stName" required placeholder="बच्चे का पूरा नाम लिखें">
+                    </div>
+                    <div class="form-group">
+                        <label>पिता / अभिभावक का नाम *</label>
+                        <input type="text" id="stFather" required placeholder="पिता / अभिभावक का नाम">
+                    </div>
+                    <div class="form-group">
+                        <label>प्रवेश हेतु कक्षा चुनें *</label>
+                        <select id="stClass" required>
+                            <option value="">कक्षा चुनें</option>
+                            <option>Nursery</option><option>KG</option>
+                            <option>कक्षा 1</option><option>कक्षा 2</option><option>कक्षा 3</option>
+                            <option>कक्षा 4</option><option>कक्षा 5</option><option>कक्षा 6</option>
+                            <option>कक्षा 7</option><option>कक्षा 8</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>मोबाइल नंबर (WhatsApp) *</label>
+                        <input type="tel" id="stPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>ग्राम / शहर एवं पूरा पता *</label>
+                    <input type="text" id="stAddress" required placeholder="ग्राम, पोस्ट, जिला">
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 8px;">📩 प्रवेश आवेदन सबमिट करें</button>
+                <div id="admissionSuccess" class="alert-success"></div>
+            </form>
+        </div>
+
+        <div class="grid-2" data-aos="fade-up">
+            <div class="card">
+                <h3 style="margin-bottom: 12px;">📄 सामान्यतः आवश्यक दस्तावेज</h3>
+                <p style="color: var(--text-muted); line-height: 2;">
+                    ✓ विद्यार्थी का जन्म प्रमाण पत्र (Birth Certificate)<br>
+                    ✓ पूर्व विद्यालय की अंकसूची एवं Transfer Certificate (TC)<br>
+                    ✓ विद्यार्थी के पासपोर्ट साइज फोटो (2–4 प्रतियाँ)<br>
+                    ✓ विद्यार्थी एवं अभिभावक का आधार कार्ड / समग्र आईडी
+                </p>
+            </div>
+            <div class="card" style="background: #f8fafc;">
+                <h3 style="margin-bottom: 12px;">📞 सीधी सहायता के लिए संपर्क करें</h3>
+                <p style="color: var(--text-muted); margin-bottom: 18px;">
+                    प्रवेश प्रक्रिया या दस्तावेजों से संबंधित किसी भी प्रश्न के लिए अभिभावक सुबह 8:00 बजे से दोपहर 2:00 बजे तक विद्यालय कार्यालय में संपर्क कर सकते हैं।
+                </p>
+                <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                    <a href="tel:+917024592100" class="btn-secondary">📞 +91 70245 92100</a>
+                    <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="btn-primary">💬 WhatsApp करें</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">
+            &copy; <span id="currentYear">2026</span> घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी • संपर्क: +91 70245 92100
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="whatsapp-float">💬 WhatsApp सहायता</a>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
