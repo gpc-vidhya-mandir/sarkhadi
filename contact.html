@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | GPC Vidya Mandir, Sarkhadi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="School Logo">
+                <div><h1>GPC Vidya Mandir</h1><span>Sarkhadi, Damoh (M.P.)</span></div>
+            </a>
+            <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="contact.html" style="color: var(--secondary); font-weight: 700;">Contact</a></li>
+                <li><a href="index.html#admission" class="btn-nav">Admission 2026–27</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 38vh;">
+        <div class="hero-content" data-aos="fade-up">
+            <span class="hero-badge">Get In Touch</span>
+            <h2>Contact School Office</h2>
+            <p>Admission, fees, ya kisi bhi jaankari ke liye humein message bhejein ya school office mein sampark karein.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="founder-box" data-aos="fade-up">
+            <div>
+                <h3 style="margin-bottom: 16px; color: var(--primary);">📍 School Address & Timing</h3>
+                <p style="margin-bottom: 12px; color: var(--text-muted);"><strong>Address:</strong> Ghanshyam Prasad Choukarya Vidya Mandir, Village Sarkhadi, District Damoh, Madhya Pradesh</p>
+                <p style="margin-bottom: 12px; color: var(--text-muted);"><strong>Office Timing:</strong> Monday – Saturday, 8:00 AM to 2:00 PM</p>
+                <p style="margin-bottom: 20px; color: var(--text-muted);"><strong>Phone / WhatsApp:</strong> +91 99999 99999</p>
+                <a href="https://wa.me/919999999999" target="_blank" class="btn-primary">Chat on WhatsApp</a>
+            </div>
+
+            <form id="contactForm">
+                <h3 style="margin-bottom: 14px;">Send Us a Message</h3>
+                <div class="form-group">
+                    <label>Your Name *</label>
+                    <input type="text" id="cName" required placeholder="Apna naam likhein">
+                </div>
+                <div class="form-group">
+                    <label>Mobile Number *</label>
+                    <input type="tel" id="cPhone" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                </div>
+                <div class="form-group">
+                    <label>Message / Inquiry *</label>
+                    <textarea id="cMsg" rows="4" required placeholder="Apna sawal yahan likhein..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                <div id="contactSuccess" class="alert-success"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi. All Rights Reserved.</div>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="firebase-config.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        document.getElementById('contactForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            await SchoolDB.add('inquiries', {
+                name: document.getElementById('cName').value.trim(),
+                phone: document.getElementById('cPhone').value.trim(),
+                message: document.getElementById('cMsg').value.trim(),
+                status: 'New'
+            });
+            const msg = document.getElementById('contactSuccess');
+            msg.style.display = 'block';
+            msg.innerText = '✅ Aapka message school office tak pahunch gaya hai. Hum jald hi call karenge!';
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>
