@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghanshyam Prasad Choukarya Vidya Mandir | Sarkhadi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Live Notice Ticker -->
+    <div class="top-ticker">
+        <span class="ticker-label">LATEST</span>
+        <div class="ticker-wrap">
+            <div class="ticker-move" id="liveTicker">Loading latest school announcements...</div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="School Logo">
+                <div>
+                    <h1>GPC Vidya Mandir</h1>
+                    <span>Sarkhadi, Damoh (M.P.)</span>
+                </div>
+            </a>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#notices">Notices</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#admission" class="btn-nav">Admission 2026–27</a></li>
+                <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content" data-aos="fade-up">
+            <span class="hero-badge">Admissions Open 2026–27</span>
+            <h2>Shaping Bright Futures with Discipline & Quality Education</h2>
+            <p>Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi mein modern teaching, strong values, aur har student ke overall development par focus kiya jata hai.</p>
+            <div class="hero-btns">
+                <a href="#admission" class="btn-primary">Apply Online Now</a>
+                <a href="#notices" class="btn-outline">View Notice Board</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Stats -->
+    <div class="stats-section" data-aos="fade-up" data-aos-delay="100">
+        <div class="stats-grid">
+            <div class="stat-item"><h3 class="counter" data-target="850">0</h3><p>Active Students</p></div>
+            <div class="stat-item"><h3 class="counter" data-target="35">0</h3><p>Qualified Teachers</p></div>
+            <div class="stat-item"><h3 class="counter" data-target="100">0</h3><p>% Board Result Focus</p></div>
+            <div class="stat-item"><h3 class="counter" data-target="15">0</h3><p>Years of Excellence</p></div>
+        </div>
+    </div>
+
+    <!-- Live Notice Board -->
+    <section class="section" id="notices">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Live Notice Board</h2>
+            <p>School ke sabhi latest circulars, exam updates aur holidays yahan turant update hote hain.</p>
+        </div>
+        <div class="grid-3" id="noticeContainer" data-aos="fade-up">
+            <!-- Dynamic Notices Yahan Load Honge -->
+        </div>
+    </section>
+
+    <!-- Founder's Message -->
+    <section class="section">
+        <div class="founder-box" data-aos="fade-up">
+            <img src="founder.jpg" alt="Founder">
+            <div>
+                <span class="badge" style="margin-bottom: 10px;">Leadership Message</span>
+                <h2 style="margin-bottom: 14px; color: var(--primary);">Hamara Lakshya: Sanskar aur Shiksha</h2>
+                <p style="color: var(--text-muted); margin-bottom: 18px;">
+                    Hamara vishwas hai ki har bacche mein aage badhne ki kshamta hoti hai. Sahi margdarshan, anushasan aur modern facilities ke saath hum students ko aane wale kal ke liye taiyar karte hain.
+                </p>
+                <a href="founder.html" class="btn-primary">Read Full Message</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Gallery -->
+    <section class="section" id="gallery">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Campus & Event Gallery</h2>
+            <p>School campus, cultural programs aur student activities ki jhalak.</p>
+        </div>
+        <div class="gallery-filters">
+            <button class="filter-btn active" onclick="filterGallery('All', this)">All</button>
+            <button class="filter-btn" onclick="filterGallery('Campus', this)">Campus</button>
+            <button class="filter-btn" onclick="filterGallery('Cultural', this)">Cultural</button>
+            <button class="filter-btn" onclick="filterGallery('Events', this)">Events</button>
+        </div>
+        <div class="grid-3" id="galleryContainer" data-aos="fade-up">
+            <!-- Dynamic Photos Yahan Load Honge -->
+        </div>
+    </section>
+
+    <!-- Online Admission Portal -->
+    <section class="section" id="admission">
+        <div class="card" data-aos="fade-up" style="max-width: 850px; margin: auto;">
+            <div class="section-header" style="margin-bottom: 25px;">
+                <h2>Online Admission Registration</h2>
+                <p>Form bharein aur turant apna Application ID paayein. School office aapse contact karega.</p>
+            </div>
+            <form id="admissionForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Student Full Name *</label>
+                        <input type="text" id="stName" required placeholder="e.g. Aarav Patel">
+                    </div>
+                    <div class="form-group">
+                        <label>Father's / Guardian's Name *</label>
+                        <input type="text" id="stFather" required placeholder="e.g. Rajesh Patel">
+                    </div>
+                    <div class="form-group">
+                        <label>Class Applying For *</label>
+                        <select id="stClass" required>
+                            <option value="">Select Class</option>
+                            <option>Nursery / KG</option>
+                            <option>Class 1 to 5</option>
+                            <option>Class 6 to 8</option>
+                            <option>Class 9 to 10</option>
+                            <option>Class 11 to 12</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Mobile Number (WhatsApp) *</label>
+                        <input type="tel" id="stPhone" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Village / Address *</label>
+                    <input type="text" id="stAddress" required placeholder="Village, Post, District">
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 10px;">Submit Admission Form</button>
+                <div id="admissionSuccess" class="alert-success"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightboxImg" src="" alt="Preview">
+        <p id="lightboxCap" style="color: #fff; margin-top: 12px;"></p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>GPC Vidya Mandir</h4>
+                <p style="font-size: 0.9rem;">Sarkhadi, District Damoh, Madhya Pradesh. Dedicated to academic excellence and holistic student growth.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="about.html">About School</a>
+                <a href="academics.html">Academics</a>
+                <a href="facilities.html">Facilities</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div>
+                <h4>Portal</h4>
+                <a href="#admission">Online Admission</a>
+                <a href="#notices">Notice Board</a>
+                <a href="admin.html">Admin Control Panel</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- WhatsApp Quick Chat (Apna number replace karein) -->
+    <a href="https://wa.me/919999999999?text=Namaste,%20mujhe%20school%20admission%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" class="whatsapp-float">
+        💬 WhatsApp Help
+    </a>
+
+    <!-- Firebase SDKs (Compat version for easy static hosting) -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
