@@ -1,81 +1,104 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | GPC Vidya Mandir, Sarkhadi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>विद्यालय परिचय | घनश्याम प्रसाद चौकरया विद्या मंदिर सरखड़ी</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <div class="top-ticker">
+        <span class="ticker-label">ताज़ा सूचना</span>
+        <div class="ticker-wrap">
+            <div class="ticker-move" id="liveTicker">📚 ज्ञान से विकास, संस्कार से उत्कर्ष • सत्र 2026–27 के लिए प्रवेश प्रारंभ • संपर्क: +91 70245 92100</div>
+        </div>
+    </div>
+
     <header>
         <div class="nav-container">
             <a href="index.html" class="brand">
-                <img src="logo.png" alt="School Logo">
-                <div><h1>GPC Vidya Mandir</h1><span>Sarkhadi, Damoh (M.P.)</span></div>
+                <img src="logo.png" alt="विद्यालय लोगो">
+                <div>
+                    <h1>घनश्याम प्रसाद चौकरया विद्या मंदिर</h1>
+                    <span>सरखड़ी, जिला दमोह (म.प्र.) • ज्ञान से विकास, संस्कार से उत्कर्ष</span>
+                </div>
             </a>
-            <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" style="color: var(--secondary); font-weight: 700;">About</a></li>
-                <li><a href="academics.html">Academics</a></li>
-                <li><a href="facilities.html">Facilities</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="index.html#admission" class="btn-nav">Admission 2026–27</a></li>
+                <li><a href="index.html">होम</a></li>
+                <li><a href="about.html" class="active">विद्यालय</a></li>
+                <li><a href="academics.html">शिक्षा व्यवस्था</a></li>
+                <li><a href="facilities.html">सुविधाएँ</a></li>
+                <li><a href="founder.html">संस्थापक</a></li>
+                <li><a href="gallery.html">गैलरी</a></li>
+                <li><a href="news.html">समाचार एवं सूचना</a></li>
+                <li><a href="contact.html">संपर्क</a></li>
+                <li><a href="admissions.html" class="btn-nav">प्रवेश 2026–27</a></li>
+                <li><a href="admin.html" style="color: #d97706; font-weight: 700;">Admin</a></li>
             </ul>
         </div>
     </header>
 
-    <section class="hero" style="min-height: 42vh;">
+    <section class="hero" style="min-height: 40vh;">
         <div class="hero-content" data-aos="fade-up">
-            <span class="hero-badge">About Our Institution</span>
-            <h2>Sanskar, Anushasan aur Adhunik Shiksha</h2>
-            <p>Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi — kshetra mein gunvattapurna shiksha ka ek vishwasniya kendra.</p>
+            <span class="hero-badge">🏛️ ABOUT OUR SCHOOL</span>
+            <h2>विद्यालय परिचय एवं उद्देश्य</h2>
+            <p>घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी — ज्ञान, संस्कार और अनुशासन के माध्यम से विद्यार्थियों के उज्ज्वल भविष्य का निर्माण।</p>
         </div>
     </section>
 
     <section class="section">
-        <div class="founder-box" data-aos="fade-up" style="margin-bottom: 45px;">
-            <img src="images/schoolimage1.jpg" alt="School Campus">
+        <div class="grid-2" data-aos="fade-up" style="align-items: center; margin-bottom: 45px;">
+            <img src="images/schoolimage1.jpg" alt="विद्यालय परिसर" style="width: 100%; border-radius: 16px; box-shadow: var(--shadow);">
             <div>
-                <span class="badge" style="margin-bottom: 10px;">Our Story</span>
-                <h2 style="margin-bottom: 12px; color: var(--primary);">Shiksha se Samaj Nirman</h2>
+                <span class="badge" style="margin-bottom: 10px;">हमारी पहचान</span>
+                <h2 style="margin-bottom: 12px; color: var(--primary);">शिक्षा से सशक्त समाज का निर्माण</h2>
                 <p style="color: var(--text-muted); margin-bottom: 14px;">
-                    Hamare vidyalaya ki sthapna is uddeshya se ki gayi thi ki Sarkhadi aur aas-paas ke gramin kshetra ke students ko shahar jaisi behtareen shiksha, discipline aur career guidance mil sake.
+                    <strong>घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी</strong> की स्थापना इस पावन उद्देश्य से की गई है कि ग्रामीण एवं क्षेत्रीय विद्यार्थियों को अपने ही क्षेत्र में गुणवत्तापूर्ण शिक्षा, उत्तम संस्कार और अनुशासित वातावरण प्राप्त हो सके।
                 </p>
-                <p style="color: var(--text-muted);">
-                    Yahan har student par vyaktigat dhyan diya jata hai taaki ve board exams ke saath-saath jeevan ki har chunauti ke liye taiyar ho sakein.
+                <p style="color: var(--text-muted); margin-bottom: 18px;">
+                    यह विद्यालय स्वर्गीय श्री घनश्याम प्रसाद चौकरया जी की स्मृति को समर्पित है और उनके छोटे भाई <strong>श्री रामकृष्ण चौकरया जी</strong> द्वारा स्थापित किया गया है।
                 </p>
+                <a href="founder.html" class="btn-primary">संस्थापक एवं प्रेरणास्रोत जानें →</a>
             </div>
         </div>
 
         <div class="grid-3" data-aos="fade-up">
             <div class="card">
-                <span class="badge">Our Vision</span>
-                <h3 style="margin: 10px 0;">Adarsh Nagrik Nirman</h3>
-                <p style="color: var(--text-muted); font-size: 0.92rem;">Aise students taiyar karna jo padhai mein avval hone ke saath-saath sanskar aur samajik zimmedari ko bhi samjhein.</p>
+                <div class="card-icon">🎯</div>
+                <span class="badge">हमारी दृष्टि (Vision)</span>
+                <h3 style="margin: 10px 0;">आदर्श नागरिक निर्माण</h3>
+                <p style="color: var(--text-muted); font-size: 0.93rem;">ऐसे विद्यार्थियों का निर्माण करना जो पढ़ाई में श्रेष्ठ होने के साथ-साथ भारतीय संस्कार, नैतिक मूल्यों और सामाजिक जिम्मेदारी को भी आत्मसात करें।</p>
             </div>
             <div class="card">
-                <span class="badge">Our Mission</span>
-                <h3 style="margin: 10px 0;">Quality & Affordable Education</h3>
-                <p style="color: var(--text-muted); font-size: 0.92rem;">Anubhavi teachers, regular tests aur practical learning ke zariye har bacche ki chhipi pratibha ko nikharna.</p>
+                <div class="card-icon">🚀</div>
+                <span class="badge">हमारा मिशन (Mission)</span>
+                <h3 style="margin: 10px 0;">सुलभ एवं उत्कृष्ट शिक्षा</h3>
+                <p style="color: var(--text-muted); font-size: 0.93rem;">समर्पित शिक्षकों, नियमित मूल्यांकन और व्यावहारिक शिक्षण के माध्यम से Nursery से कक्षा 8 तक के प्रत्येक बच्चे की प्रतिभा को निखारना।</p>
             </div>
             <div class="card">
-                <span class="badge">Core Values</span>
-                <h3 style="margin: 10px 0;">Discipline & Respect</h3>
-                <p style="color: var(--text-muted); font-size: 0.92rem;">Samay ki pabandi, imandari, aur guru-shishya parampara ka samman hamare campus ki pehchan hai.</p>
+                <div class="card-icon">⭐</div>
+                <span class="badge">मूल सिद्धांत (Values)</span>
+                <h3 style="margin: 10px 0;">ज्ञान से विकास, संस्कार से उत्कर्ष</h3>
+                <p style="color: var(--text-muted); font-size: 0.93rem;">ईमानदारी, समय की पाबंदी, परिश्रम और गुरु-शिष्य परंपरा का सम्मान हमारे विद्यालय परिवार के मुख्य आधार हैं।</p>
             </div>
         </div>
     </section>
 
     <footer>
-        <div class="footer-bottom">&copy; 2026 Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi. All Rights Reserved.</div>
+        <div class="footer-bottom">
+            &copy; <span id="currentYear">2026</span> घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी • संपर्क: +91 70245 92100
+        </div>
     </footer>
 
-    <a href="https://wa.me/919999999999" target="_blank" class="whatsapp-float">💬 WhatsApp Help</a>
+    <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="whatsapp-float">💬 WhatsApp सहायता</a>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ duration: 800, once: true });</script>
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
