@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>समाचार एवं सूचना पटल | घनश्याम प्रसाद चौकरया विद्या मंदिर सरखड़ी</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-ticker">
+        <span class="ticker-label">ताज़ा सूचना</span>
+        <div class="ticker-wrap">
+            <div class="ticker-move" id="liveTicker">📚 ज्ञान से विकास, संस्कार से उत्कर्ष • सत्र 2026–27 के लिए प्रवेश प्रारंभ • संपर्क: +91 70245 92100</div>
+        </div>
+    </div>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="विद्यालय लोगो">
+                <div>
+                    <h1>घनश्याम प्रसाद चौकरया विद्या मंदिर</h1>
+                    <span>सरखड़ी, जिला दमोह (म.प्र.) • ज्ञान से विकास, संस्कार से उत्कर्ष</span>
+                </div>
+            </a>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">होम</a></li>
+                <li><a href="about.html">विद्यालय</a></li>
+                <li><a href="academics.html">शिक्षा व्यवस्था</a></li>
+                <li><a href="facilities.html">सुविधाएँ</a></li>
+                <li><a href="founder.html">संस्थापक</a></li>
+                <li><a href="gallery.html">गैलरी</a></li>
+                <li><a href="news.html" class="active">समाचार एवं सूचना</a></li>
+                <li><a href="contact.html">संपर्क</a></li>
+                <li><a href="admissions.html" class="btn-nav">प्रवेश 2026–27</a></li>
+                <li><a href="admin.html" style="color: #d97706; font-weight: 700;">Admin</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-content" data-aos="fade-up">
+            <span class="hero-badge">📰 NEWS & NOTICES</span>
+            <h2>समाचार एवं महत्वपूर्ण सूचनाएँ</h2>
+            <p>विद्यालय की नवीनतम सूचनाएँ, प्रवेश अपडेट, परीक्षा समय-सारणी और आगामी कार्यक्रमों की जानकारी।</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="gallery-filters" data-aos="fade-up">
+            <button class="filter-btn active" onclick="filterNews('All', this)">सभी सूचनाएँ</button>
+            <button class="filter-btn" onclick="filterNews('प्रवेश', this)">प्रवेश (Admission)</button>
+            <button class="filter-btn" onclick="filterNews('परीक्षा', this)">परीक्षा (Exam)</button>
+            <button class="filter-btn" onclick="filterNews('कार्यक्रम', this)">कार्यक्रम (Events)</button>
+            <button class="filter-btn" onclick="filterNews('अवकाश', this)">अवकाश (Holiday)</button>
+        </div>
+
+        <div class="grid-3" id="newsPageContainer" data-aos="fade-up"></div>
+
+        <div class="card" data-aos="fade-up" style="margin-top: 40px; background: #fffbeb; border-left: 5px solid var(--accent);">
+            <h3 style="margin-bottom: 8px;">⚠️ अभिभावकों के लिए महत्वपूर्ण नोट</h3>
+            <p style="color: var(--text-muted); font-size: 0.94rem;">
+                किसी भी सूचना की पुष्टि या अतिरिक्त जानकारी के लिए विद्यालय कार्यालय के नंबर <strong>+91 70245 92100</strong> पर सीधे कॉल या WhatsApp करें। विस्तृत लेखों के लिए हमारा <a href="http://gpcvidhyamandir.blogspot.com/" target="_blank" rel="noopener" style="color: var(--secondary); font-weight: 700;">School Blog</a> भी देखें।
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">
+            &copy; <span id="currentYear">2026</span> घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी • संपर्क: +91 70245 92100
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="whatsapp-float">💬 WhatsApp सहायता</a>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
+    <script>
+        let cachedNews = [];
+        async function loadNewsPage() {
+            cachedNews = await SchoolDB.get('notices');
+            renderNewsList(cachedNews);
+        }
+        function renderNewsList(list) {
+            document.getElementById('newsPageContainer').innerHTML = list.length ? list.map(n => `
+                <div class="card notice-card">
+                    <span class="badge">📢 ${n.category}</span>
+                    <h3 style="font-size: 1.1rem;">${n.title}</h3>
+                    <p style="font-size: 0.92rem; color: var(--text-muted);">${n.details || 'विद्यालय कार्यालय द्वारा जारी आधिकारिक सूचना।'}</p>
+                    <span class="notice-date">📅 दिनांक: ${n.date || 'नवीनतम'}</span>
+                </div>
+            `).join('') : '<p style="text-align:center; grid-column: 1/-1;">इस श्रेणी में अभी कोई सूचना उपलब्ध नहीं है।</p>';
+        }
+        function filterNews(cat, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderNewsList(cat === 'All' ? cachedNews : cachedNews.filter(n => n.category === cat));
+        }
+        loadNewsPage();
+    </script>
+</body>
+</html>
