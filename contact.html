@@ -1,81 +1,124 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | GPC Vidya Mandir, Sarkhadi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>संपर्क करें (Contact Us) | घनश्याम प्रसाद चौकरया विद्या मंदिर सरखड़ी</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <div class="top-ticker">
+        <span class="ticker-label">ताज़ा सूचना</span>
+        <div class="ticker-wrap">
+            <div class="ticker-move" id="liveTicker">📚 ज्ञान से विकास, संस्कार से उत्कर्ष • सत्र 2026–27 के लिए प्रवेश प्रारंभ • संपर्क: +91 70245 92100</div>
+        </div>
+    </div>
+
     <header>
         <div class="nav-container">
             <a href="index.html" class="brand">
-                <img src="logo.png" alt="School Logo">
-                <div><h1>GPC Vidya Mandir</h1><span>Sarkhadi, Damoh (M.P.)</span></div>
+                <img src="logo.png" alt="विद्यालय लोगो">
+                <div>
+                    <h1>घनश्याम प्रसाद चौकरया विद्या मंदिर</h1>
+                    <span>सरखड़ी, जिला दमोह (म.प्र.) • ज्ञान से विकास, संस्कार से उत्कर्ष</span>
+                </div>
             </a>
-            <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="academics.html">Academics</a></li>
-                <li><a href="facilities.html">Facilities</a></li>
-                <li><a href="contact.html" style="color: var(--secondary); font-weight: 700;">Contact</a></li>
-                <li><a href="index.html#admission" class="btn-nav">Admission 2026–27</a></li>
+                <li><a href="index.html">होम</a></li>
+                <li><a href="about.html">विद्यालय</a></li>
+                <li><a href="academics.html">शिक्षा व्यवस्था</a></li>
+                <li><a href="facilities.html">सुविधाएँ</a></li>
+                <li><a href="founder.html">संस्थापक</a></li>
+                <li><a href="gallery.html">गैलरी</a></li>
+                <li><a href="news.html">समाचार एवं सूचना</a></li>
+                <li><a href="contact.html" class="active">संपर्क</a></li>
+                <li><a href="admissions.html" class="btn-nav">प्रवेश 2026–27</a></li>
+                <li><a href="admin.html" style="color: #d97706; font-weight: 700;">Admin</a></li>
             </ul>
         </div>
     </header>
 
-    <section class="hero" style="min-height: 38vh;">
+    <section class="hero" style="min-height: 40vh;">
         <div class="hero-content" data-aos="fade-up">
-            <span class="hero-badge">Get In Touch</span>
-            <h2>Contact School Office</h2>
-            <p>Admission, fees, ya kisi bhi jaankari ke liye humein message bhejein ya school office mein sampark karein.</p>
+            <span class="hero-badge">📞 CONTACT US</span>
+            <h2>विद्यालय कार्यालय से संपर्क करें</h2>
+            <p>प्रवेश, शैक्षणिक जानकारी या किसी भी सुझाव के लिए हमें संदेश भेजें अथवा सीधे कॉल/WhatsApp करें।</p>
         </div>
     </section>
 
     <section class="section">
-        <div class="founder-box" data-aos="fade-up">
+        <div class="grid-3" data-aos="fade-up" style="margin-bottom: 42px;">
+            <div class="card" style="text-align: center;">
+                <div class="card-icon">📞</div>
+                <h3>फोन संपर्क</h3>
+                <p style="color: var(--text-muted); margin: 8px 0 14px;">+91 70245 92100</p>
+                <a href="tel:+917024592100" class="btn-secondary">अभी कॉल करें</a>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div class="card-icon">💬</div>
+                <h3>WhatsApp संदेश</h3>
+                <p style="color: var(--text-muted); margin: 8px 0 14px;">त्वरित जानकारी के लिए संदेश भेजें</p>
+                <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="btn-primary">WhatsApp करें</a>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div class="card-icon">📍</div>
+                <h3>विद्यालय पता</h3>
+                <p style="color: var(--text-muted); margin: 8px 0 14px;">ग्राम सरखड़ी, जिला दमोह (म.प्र.)</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Ghanshyam+Prasad+Choukarya+Vidya+Mandir+Sarkhadi" target="_blank" rel="noopener" class="btn-secondary">Google Maps देखें</a>
+            </div>
+        </div>
+
+        <div class="card grid-2" data-aos="fade-up" style="align-items: center;">
             <div>
-                <h3 style="margin-bottom: 16px; color: var(--primary);">📍 School Address & Timing</h3>
-                <p style="margin-bottom: 12px; color: var(--text-muted);"><strong>Address:</strong> Ghanshyam Prasad Choukarya Vidya Mandir, Village Sarkhadi, District Damoh, Madhya Pradesh</p>
-                <p style="margin-bottom: 12px; color: var(--text-muted);"><strong>Office Timing:</strong> Monday – Saturday, 8:00 AM to 2:00 PM</p>
-                <p style="margin-bottom: 20px; color: var(--text-muted);"><strong>Phone / WhatsApp:</strong> +91 99999 99999</p>
-                <a href="https://wa.me/919999999999" target="_blank" class="btn-primary">Chat on WhatsApp</a>
+                <span class="badge" style="margin-bottom: 10px;">कार्यालय विवरण</span>
+                <h2 style="margin-bottom: 14px; color: var(--primary);">घनश्याम प्रसाद चौकरया विद्या मंदिर</h2>
+                <p style="margin-bottom: 10px; color: var(--text-muted);"><strong>स्थान:</strong> ग्राम सरखड़ी, जिला दमोह, मध्य प्रदेश</p>
+                <p style="margin-bottom: 10px; color: var(--text-muted);"><strong>कार्यालय समय:</strong> सोमवार से शनिवार, प्रातः 8:00 से दोपहर 2:00 बजे तक</p>
+                <p style="margin-bottom: 18px; color: var(--text-muted);"><strong>संपर्क सूत्र:</strong> +91 70245 92100</p>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="https://www.facebook.com/profile.php?id=61590847181923" target="_blank" rel="noopener" class="btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;">📘 Facebook</a>
+                    <a href="https://www.instagram.com/g.p.c_vidhya_mandir_sarkhadi?stkn=NDV6NWd6Y3VtcXJu" target="_blank" rel="noopener" class="btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;">📷 Instagram</a>
+                    <a href="http://gpcvidhyamandir.blogspot.com/" target="_blank" rel="noopener" class="btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;">📰 Blog</a>
+                </div>
             </div>
 
             <form id="contactForm">
-                <h3 style="margin-bottom: 14px;">Send Us a Message</h3>
+                <h3 style="margin-bottom: 14px;">हमें सीधा संदेश भेजें</h3>
                 <div class="form-group">
-                    <label>Your Name *</label>
-                    <input type="text" id="cName" required placeholder="Apna naam likhein">
+                    <label>आपका पूरा नाम *</label>
+                    <input type="text" id="cName" required placeholder="अपना नाम लिखें">
                 </div>
                 <div class="form-group">
-                    <label>Mobile Number *</label>
-                    <input type="tel" id="cPhone" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                    <label>मोबाइल नंबर *</label>
+                    <input type="tel" id="cPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर">
                 </div>
                 <div class="form-group">
-                    <label>Message / Inquiry *</label>
-                    <textarea id="cMsg" rows="4" required placeholder="Apna sawal yahan likhein..."></textarea>
+                    <label>आपका संदेश / प्रश्न *</label>
+                    <textarea id="cMsg" rows="4" required placeholder="अपना प्रश्न या संदेश यहाँ लिखें..."></textarea>
                 </div>
-                <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                <button type="submit" class="btn-primary" style="width: 100%;">📩 संदेश भेजें</button>
                 <div id="contactSuccess" class="alert-success"></div>
             </form>
         </div>
     </section>
 
     <footer>
-        <div class="footer-bottom">&copy; 2026 Ghanshyam Prasad Choukarya Vidya Mandir, Sarkhadi. All Rights Reserved.</div>
+        <div class="footer-bottom">
+            &copy; <span id="currentYear">2026</span> घनश्याम प्रसाद चौकरया विद्या मंदिर, सरखड़ी • संपर्क: +91 70245 92100
+        </div>
     </footer>
+
+    <a href="https://wa.me/917024592100" target="_blank" rel="noopener" class="whatsapp-float">💬 WhatsApp सहायता</a>
 
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
     <script>
-        AOS.init({ duration: 800, once: true });
         document.getElementById('contactForm').addEventListener('submit', async (e) => {
             e.preventDefault();
             await SchoolDB.add('inquiries', {
@@ -86,7 +129,7 @@
             });
             const msg = document.getElementById('contactSuccess');
             msg.style.display = 'block';
-            msg.innerText = '✅ Aapka message school office tak pahunch gaya hai. Hum jald hi call karenge!';
+            msg.innerText = '✅ आपका संदेश विद्यालय कार्यालय तक पहुँच गया है। हम शीघ्र ही आपसे संपर्क करेंगे!';
             e.target.reset();
         });
     </script>
